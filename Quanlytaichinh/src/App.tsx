@@ -1,7 +1,8 @@
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import LoginForm from './components/forms/LoginForm';
-import Dashboard from './components/dashboard/dashboard';
+
 import RegisterForm from './components/forms/RegisterForm';
+import Dashboard from './pages/dashboard/dashboard';
 
 function App() {
   return (
