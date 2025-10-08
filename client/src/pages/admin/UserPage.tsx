@@ -9,31 +9,31 @@ interface User {
   email: string;
   phone: string;
   gender: "Male" | "Female";
-  status: "Active" | "Deactivata"; // Sửa lỗi chính tả "Deactivata" thành "Deactivated" nếu có thể
+  status: "Active" | "Deactive"; // Sửa lỗi chính tả "Deactive" thành "Deactivated" nếu có thể
 }
 
 // Dữ liệu người dùng mẫu (20 người dùng)
 const allUsers: User[] = [
   { id: 1, name: "Nguyễn Văn A", email: "nguyenvanA@gmail.com", phone: "0987654321", gender: "Female", status: "Active" },
-  { id: 2, name: "Phạm Thị B", email: "phamthiB@gmail.com", phone: "0987654321", gender: "Male", status: "Deactivata" },
+  { id: 2, name: "Phạm Thị B", email: "phamthiB@gmail.com", phone: "0987654321", gender: "Male", status: "Deactive" },
   { id: 3, name: "Trần Minh C", email: "tranminhC@gmail.com", phone: "0987654321", gender: "Male", status: "Active" },
-  { id: 4, name: "Nguyễn Duy D", email: "nguyenduyD@gmail.com", phone: "0987654321", gender: "Female", status: "Deactivata" },
+  { id: 4, name: "Nguyễn Duy D", email: "nguyenduyD@gmail.com", phone: "0987654321", gender: "Female", status: "Deactive" },
   { id: 5, name: "Nguyễn Quang E", email: "nguyenquangE@gmail.com", phone: "0987654321", gender: "Male", status: "Active" },
-  { id: 6, name: "Ngô Văn F", email: "ngovanF@gmail.com", phone: "0987654321", gender: "Female", status: "Deactivata" },
-  { id: 7, name: "Hồ Xuân G", email: "hoxuanG@gmail.com", phone: "0987654321", gender: "Female", status: "Deactivata" },
+  { id: 6, name: "Ngô Văn F", email: "ngovanF@gmail.com", phone: "0987654321", gender: "Female", status: "Deactive" },
+  { id: 7, name: "Hồ Xuân G", email: "hoxuanG@gmail.com", phone: "0987654321", gender: "Female", status: "Deactive" },
   { id: 8, name: "Trịnh Quốc K", email: "trinhquocK@gmail.com", phone: "0987654321", gender: "Male", status: "Active" },
   { id: 9, name: "Lê Thị L", email: "lethiL@gmail.com", phone: "0987654322", gender: "Female", status: "Active" },
-  { id: 10, name: "Võ Minh M", email: "vominhM@gmail.com", phone: "0987654323", gender: "Male", status: "Deactivata" },
+  { id: 10, name: "Võ Minh M", email: "vominhM@gmail.com", phone: "0987654323", gender: "Male", status: "Deactive" },
   { id: 11, name: "Đặng Thu N", email: "dangthuN@gmail.com", phone: "0987654324", gender: "Female", status: "Active" },
-  { id: 12, name: "Bùi Quốc O", email: "buiquocO@gmail.com", phone: "0987654325", gender: "Male", status: "Deactivata" },
+  { id: 12, name: "Bùi Quốc O", email: "buiquocO@gmail.com", phone: "0987654325", gender: "Male", status: "Deactive" },
   { id: 13, name: "Mai Thanh P", email: "maithanhP@gmail.com", phone: "0987654326", gender: "Female", status: "Active" },
-  { id: 14, name: "Hoàng Văn Q", email: "hoangvanQ@gmail.com", phone: "0987654327", gender: "Male", status: "Deactivata" },
+  { id: 14, name: "Hoàng Văn Q", email: "hoangvanQ@gmail.com", phone: "0987654327", gender: "Male", status: "Deactive" },
   { id: 15, name: "Phan Thị R", email: "phanthiR@gmail.com", phone: "0987654328", gender: "Female", status: "Active" },
-  { id: 16, name: "Vương Đình S", email: "vuongdinhS@gmail.com", phone: "0987654329", gender: "Male", status: "Deactivata" },
+  { id: 16, name: "Vương Đình S", email: "vuongdinhS@gmail.com", phone: "0987654329", gender: "Male", status: "Deactive" },
   { id: 17, name: "Đỗ Thị T", email: "dothiT@gmail.com", phone: "0987654330", gender: "Female", status: "Active" },
-  { id: 18, name: "Chu Văn U", email: "chuvanU@gmail.com", phone: "0987654331", gender: "Male", status: "Deactivata" },
+  { id: 18, name: "Chu Văn U", email: "chuvanU@gmail.com", phone: "0987654331", gender: "Male", status: "Deactive" },
   { id: 19, name: "Nguyễn Thị V", email: "nguyenthIV@gmail.com", phone: "0987654332", gender: "Female", status: "Active" },
-  { id: 20, name: "Trần Văn X", email: "tranvanX@gmail.com", phone: "0987654333", gender: "Male", status: "Deactivata" },
+  { id: 20, name: "Trần Văn X", email: "tranvanX@gmail.com", phone: "0987654333", gender: "Male", status: "Deactive" },
 ];
 
 const UsersPage: React.FC = () => {
@@ -70,7 +70,7 @@ const UsersPage: React.FC = () => {
     setUsers(prevUsers =>
       prevUsers.map(user =>
         user.id === id
-          ? { ...user, status: user.status === "Active" ? "Deactivata" : "Active" }
+          ? { ...user, status: user.status === "Active" ? "Deactive" : "Active" }
           : user
       )
     );

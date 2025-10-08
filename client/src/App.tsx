@@ -2,7 +2,8 @@ import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-d
 import LoginForm from './components/forms/LoginForm';
 
 import RegisterForm from './components/forms/RegisterForm';
-import Dashboard from './pages/dashboard/dashboard';
+import Dashboard from './pages/admin/dashboard';
+import InfoManager from './pages/users/InfoManager';
 
 function App() {
   return (
@@ -19,6 +20,9 @@ function App() {
 
         {/* Route Dashboard */}
         <Route path="/dashboard" element={<Dashboard />} />
+
+        {/**rote trang user */}
+        <Route path="/InfoManager" element={<InfoManager />} />
 
         {/* Route 404 - không tìm thấy trang */}
         <Route path="*" element={<Navigate to="/register" replace />} />

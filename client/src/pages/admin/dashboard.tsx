@@ -4,11 +4,12 @@
 /* eslint-disable react-refresh/only-export-components */
 import React, { useState } from "react";
 import UsersPage from "./UserPage"; // Import component UsersPage mới
+import { useNavigate } from "react-router-dom";
+import CategoryPage from "./CategoryPage";
 
 const Dashboard: React.FC = () => {
   const [activeTab, setActiveTab] = useState("Dashboard"); // State để quản lý tab hiện tại
   const navigate = useNavigate(); // Khởi tạo hook navigate
-  const [activeTab, setActiveTab] = useState("Dashboard");
   const [showLogoutModal, setShowLogoutModal] = useState(false); // State mới cho modal đăng xuất
 
   const handleLogoutConfirm = () => {
@@ -135,6 +136,7 @@ const Dashboard: React.FC = () => {
       case "Users":
         return <UsersPage />; // Render UsersPage khi activeTab là "Users"
       case "Category":
+        return <CategoryPage />
         return (
           <div style={styles.mainContent}>
             <h2 style={{ padding: "20px" }}>Category Page Content</h2>
